@@ -20,7 +20,7 @@ Most of my production work lives in private company repos, so what you see here 
 - Full-stack product development with TypeScript, React, Next.js, Node.js, PostgreSQL, and Prisma
 - AI features that solve real product problems
 - APIs, data models, authentication, caching, and frontend UX
-- Early-stage products where I can own a feature from idea to production
+- Large-scale products where I can own a feature from idea to production
 
 ### ✨ How I like to work
 
